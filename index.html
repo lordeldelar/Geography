@@ -1,0 +1,1397 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>شرح فصول مراجعة الجغرافيا | الصف الثالث الثانوي 2026</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&family=Tajawal:wght@400;500;700;800;900&family=Reem+Kufi:wght@400;500;600;700&family=Amiri:ital,wght@0,400;0,700;1,400&family=Noto+Naskh+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box;}
+    html{scroll-behavior:smooth;}
+    :root{
+      --bg-light:#fdfaf6;
+      --paper:#fffcf8;
+      --ink:#2c231e;
+      --primary:#1a4a7a;
+      --primary-light:#2563a8;
+      --accent:#c0882a;
+      --accent-light:#d4a845;
+      --soft-border:#d4c9b8;
+      --muted:#6b5e4f;
+      --glass-bg:rgba(255,252,248,0.75);
+      --dark-bg:#0d1520;
+      --dark-paper:#111c2e;
+      --dark-ink:#e8f0fa;
+      --gold:#d4a845;
+      --red:#a83232;
+      --teal:#1a7a6e;
+      --cream:#f5ebe0;
+    }
+    body.dark{
+      --bg-light:#0d1520;
+      --paper:#111c2e;
+      --ink:#e8f0fa;
+      --soft-border:#2a3a55;
+      --muted:#8899bb;
+      --glass-bg:rgba(17,28,46,0.85);
+    }
+    body{
+      background:var(--bg-light);
+      color:var(--ink);
+      font-family:'Cairo',sans-serif;
+      font-size:17px;
+      line-height:1.85;
+      overflow-x:hidden;
+      transition:background 0.3s,color 0.3s;
+    }
+    h1,h2,h3,h4{font-family:'Tajawal',sans-serif;}
+
+    /* ===== BRAND BAR ===== */
+    .brand-bar{
+      width:100%;
+      background:var(--dark-bg);
+      padding:14px 20px 10px;
+      text-align:center;
+      border-bottom:1px solid rgba(26,74,122,0.4);
+    }
+    .brand-name{
+      font-family:'Reem Kufi',sans-serif;
+      font-size:clamp(22px,6vw,48px);
+      font-weight:700;
+      letter-spacing:6px;
+      display:inline-block;
+      background:linear-gradient(90deg,var(--primary-light),var(--gold),var(--teal),var(--accent),var(--primary-light));
+      background-size:300% auto;
+      -webkit-background-clip:text;
+      -webkit-text-fill-color:transparent;
+      background-clip:text;
+      animation:brandShine 4s linear infinite;
+    }
+    .brand-line{
+      height:2px;
+      background:linear-gradient(90deg,transparent,var(--accent),var(--primary),var(--teal),transparent);
+      margin-top:8px;
+      animation:lineGlow 2.5s ease-in-out infinite alternate;
+    }
+    @keyframes brandShine{0%{background-position:0% center;}100%{background-position:300% center;}}
+    @keyframes lineGlow{from{opacity:0.4;}to{opacity:1;}}
+
+    /* ===== CUSTOM HEADER ===== */
+    .custom-header{
+      background-color:var(--dark-bg);
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      width:100%;
+      padding:18px 24px;
+      box-sizing:border-box;
+      border-bottom:1px solid rgba(212,168,69,0.2);
+    }
+    .image-group{display:block;lex;flex-direction:column;align-items:center;gap:20px;}
+    .rotating-img{
+      width:90px !important; height:90px !important;
+      border-radius:80%;
+      object-fit:cover;
+      border:2px solid var(--gold);
+      box-shadow:0 0 18px rgba(212,168,69,0.5);
+      animation:spin 12s linear infinite;
+      cursor:pointer;
+      background:var(--dark-paper);
+    }
+    @keyframes spin{from{transform:rotate(0deg);}to{transform:rotate(360deg);}}
+    .img-caption{color:var(--ink);font-size:13px;font-weight:bold;}
+    .animated-text{
+      background:linear-gradient(to right,var(--accent),var(--primary-light),var(--teal),var(--gold),var(--accent));
+      background-size:300% auto;
+      -webkit-background-clip:text;
+      background-clip:text;
+      color:transparent;
+      font-weight:bold;
+      display:inline-block;
+      animation:flowColors 4s linear infinite;
+      font-family:'Reem Kufi',sans-serif;
+    }
+    @keyframes flowColors{0%{background-position:0% center;}100%{background-position:300% center;}}
+
+    /* ===== COVER ===== */
+    .cover{
+      min-height:90vh;
+      background:linear-gradient(145deg,#0d1520 0%,#121e35 40%,#0a1f18 80%,#0d1520 100%);
+      display:flex;
+      flex-direction:column;
+      align-items:center;
+      justify-content:center;
+      position:relative;
+      overflow:hidden;
+      padding:60px 20px;
+    }
+    .cover-grid{
+      position:absolute;
+      inset:0;
+      background-image:radial-gradient(circle at 25% 40%,rgba(26,122,110,0.18) 0%,transparent 35%),
+                        radial-gradient(circle at 80% 60%,rgba(212,168,69,0.12) 0%,transparent 35%),
+                        radial-gradient(circle at 55% 15%,rgba(26,74,122,0.1) 0%,transparent 30%);
+    }
+    .cover::before{
+      content:'';
+      position:absolute;
+      inset:0;
+      background-image:repeating-linear-gradient(
+        0deg,
+        transparent,
+        transparent 40px,
+        rgba(26,122,110,0.04) 40px,
+        rgba(26,122,110,0.04) 41px
+      );
+    }
+    .cover-badge{
+      border:1px solid rgba(212,168,69,0.7);
+      padding:6px 24px;
+      font-size:13px;
+      letter-spacing:3px;
+      color:var(--gold);
+      margin-bottom:28px;
+      font-weight:700;
+      background:rgba(0,0,0,0.3);
+      backdrop-filter:blur(6px);
+      border-radius:40px;
+      font-family:'Reem Kufi',sans-serif;
+    }
+    .cover-title{
+      font-size:clamp(44px,10vw,90px);
+      font-weight:900;
+      color:#fff;
+      line-height:1.15;
+      text-align:center;
+      font-family:'Amiri',serif;
+    }
+    .cover-title .primary{color:#52d4c0;}
+    .cover-title .gold{color:var(--gold);}
+    .cover-title .teal{color:#52a8d4;}
+    .cover-title .small{
+      font-size:clamp(15px,3vw,24px);
+      font-weight:400;
+      color:rgba(255,255,255,0.55);
+      display:block;
+      letter-spacing:2px;
+      margin-top:14px;
+      font-family:'Noto Naskh Arabic',serif;
+    }
+    .central-image-container{
+      display:flex;justify-content:center;align-items:center;
+      margin-bottom:20px;position:relative;z-index:2;
+    }
+    .central-rotating-img{
+      width:170px;height:170px;
+      border-radius:50%;
+      border:4px solid rgba(212,168,69,0.7);
+      box-shadow:0 0 30px rgba(26,122,110,0.4),0 0 60px rgba(26,74,122,0.3);
+      object-fit:cover;
+      animation:rotateCenter 14s linear infinite;
+    }
+    @keyframes rotateCenter{from{transform:rotate(0deg);}to{transform:rotate(360deg);}}
+
+    /* ===== TOP BAR ===== */
+    .top-bar{
+      display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;
+      background:var(--glass-bg);backdrop-filter:blur(14px);
+      padding:12px 24px;border-bottom:1px solid var(--soft-border);
+      position:sticky;top:0;z-index:50;
+    }
+    .search-wrapper{display:flex;gap:8px;flex:2 1 260px;}
+    #searchInput{
+      flex:1;padding:10px 18px;border:2px solid var(--soft-border);border-radius:60px;
+      font-family:'Cairo',sans-serif;font-size:15px;background:var(--paper);color:var(--ink);
+    }
+    #searchInput:focus{border-color:var(--teal);outline:none;box-shadow:0 0 0 3px rgba(26,122,110,0.2);}
+    #searchBtn{
+      background:var(--teal);color:white;border:none;border-radius:60px;padding:0 22px;
+      font-weight:700;font-size:15px;cursor:pointer;transition:0.2s;
+    }
+    #searchBtn:hover{background:#22a090;transform:scale(0.97);}
+    .dark-toggle{
+      background:var(--teal);color:white;border:none;border-radius:60px;padding:8px 18px;
+      font-weight:700;font-size:14px;cursor:pointer;display:flex;align-items:center;gap:8px;
+      margin-right:10px;transition:0.2s;
+    }
+    .dark-toggle:hover{background:#22a090;transform:scale(0.97);}
+    .search-results{
+      max-height:240px;overflow-y:auto;background:var(--paper);border-radius:20px;margin-top:8px;
+      padding:8px;box-shadow:0 15px 30px -10px rgba(0,0,0,0.12);list-style:none;display:none;
+      position:absolute;width:100%;z-index:60;
+    }
+    .search-results li{padding:10px 16px;border-radius:40px;cursor:pointer;}
+    .search-results li:hover{background:var(--teal);color:white;}
+
+    /* ===== PROGRESS ===== */
+    .progress-container{width:100%;height:4px;background:var(--soft-border);}
+    .progress-bar{
+      height:4px;
+      background:linear-gradient(90deg,var(--teal),var(--gold),var(--primary));
+      width:0%;transition:width 0.1s;
+    }
+
+    /* ===== TOC ===== */
+    .toc-wrap{background:var(--dark-bg);padding:30px 20px;}
+    .toc-title{
+      color:var(--gold);font-weight:700;letter-spacing:4px;margin-bottom:20px;
+      font-size:18px;text-align:center;font-family:'Reem Kufi',sans-serif;
+    }
+    .cards-gallery{
+      display:flex;flex-wrap:wrap;gap:14px 20px;list-style:none;
+      max-width:1100px;margin:0 auto;justify-content:center;
+    }
+    .cards-gallery a{
+      color:#c8d8f0;text-decoration:none;font-size:15px;font-weight:600;padding:10px 20px;
+      border-radius:60px;background:rgba(255,255,255,0.04);border:1.5px solid transparent;
+      display:inline-flex;align-items:center;gap:8px;backdrop-filter:blur(4px);
+      position:relative;overflow:hidden;transition:all 0.3s;
+    }
+    .cards-gallery a::before{
+      content:'';position:absolute;top:-2px;left:-2px;right:-2px;bottom:-2px;
+      background:linear-gradient(45deg,var(--teal),var(--gold),var(--primary),var(--teal));
+      background-size:300% 300%;border-radius:60px;z-index:-1;opacity:0;transition:opacity 0.3s;
+      animation:neonMove 3s linear infinite;
+    }
+    .cards-gallery a:hover::before{opacity:1;}
+    .cards-gallery a:hover{color:white;transform:translateY(-3px) scale(1.02);box-shadow:0 10px 20px -5px rgba(0,0,0,0.4);}
+    @keyframes neonMove{0%{background-position:0% 0%;}50%{background-position:100% 100%;}100%{background-position:0% 0%;}}
+
+    /* ===== CONTAINER ===== */
+    .container{max-width:1000px;margin:0 auto;padding:0 24px;}
+    .chapter{padding:70px 0 40px;border-bottom:1px solid var(--soft-border);}
+
+    .chapter-header{display:flex;align-items:center;gap:15px;margin-bottom:28px;}
+    .chapter-icon{
+      font-size:44px;background:var(--glass-bg);width:76px;height:76px;border-radius:28px;
+      display:flex;align-items:center;justify-content:center;backdrop-filter:blur(8px);
+      border:1px solid var(--soft-border);transition:all 0.4s;animation:softPulse 3.5s infinite;
+      position:relative;
+    }
+    .chapter-icon::before{
+      content:'';position:absolute;top:-3px;left:-3px;right:-3px;bottom:-3px;
+      background:linear-gradient(45deg,var(--teal),var(--gold),var(--primary));
+      background-size:200% 200%;border-radius:31px;z-index:-1;opacity:0;transition:opacity 0.3s;
+      animation:neonMove 3s linear infinite;
+    }
+    .chapter-icon:hover::before{opacity:1;}
+    .chapter-icon:hover{transform:rotate(5deg) scale(1.1);border-color:transparent;}
+    @keyframes softPulse{0%,100%{box-shadow:0 0 0 0 rgba(26,122,110,0.25);}50%{box-shadow:0 0 0 12px rgba(26,122,110,0);}}
+    .chapter-title{
+      font-size:clamp(24px,5vw,36px);
+      font-weight:800;
+      font-family:'Amiri',serif;
+    }
+
+    /* ===== CARDS ===== */
+    .bio-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:24px 0;}
+    .bio-card{
+      background:var(--paper);color:var(--ink);border-radius:28px;padding:22px;
+      border:1px solid var(--soft-border);backdrop-filter:blur(8px);position:relative;
+      transition:transform 0.3s,box-shadow 0.3s;
+    }
+    .bio-card:hover{transform:translateY(-5px);box-shadow:0 20px 28px -10px rgba(0,0,0,0.15);}
+    .bio-card::before{
+      content:'';position:absolute;top:-3px;left:-3px;right:-3px;bottom:-3px;
+      background:linear-gradient(45deg,var(--teal),var(--gold),var(--primary),var(--teal));
+      background-size:300% 300%;border-radius:31px;z-index:-1;opacity:0;transition:opacity 0.4s;
+      animation:neonMove 3s linear infinite;
+    }
+    .bio-card:hover::before{opacity:1;}
+    .bio-card h4{margin-bottom:10px;color:var(--teal);}
+    .bio-card ul{padding-right:18px;}
+    .bio-card li{margin-bottom:4px;}
+
+    .pullquote{
+      border-right:7px solid var(--teal);padding:16px 28px;margin:30px 0;
+      background:rgba(26,122,110,0.07);border-radius:0 60px 60px 0;
+      font-weight:600;font-size:17px;
+    }
+    .table-main{
+      width:100%;border-collapse:collapse;margin:28px 0;
+      background:var(--paper);border-radius:20px;overflow:hidden;
+    }
+    .table-main th{background:var(--teal);color:white;padding:14px 16px;text-align:right;}
+    .table-main td{padding:12px 16px;border-bottom:1px solid var(--soft-border);}
+    .table-main tr:last-child td{border-bottom:none;}
+    .table-main tr:hover td{background:rgba(26,122,110,0.05);}
+
+    /* ===== QUIZ ===== */
+    .quiz-section{
+      background:var(--paper);border-radius:36px;padding:26px 28px;margin:36px 0;
+      border:1px solid var(--soft-border);box-shadow:0 12px 24px -8px rgba(0,0,0,0.06);
+    }
+    .quiz-question{font-weight:700;margin:18px 0 10px;font-family:'Noto Naskh Arabic',serif;font-size:16px;}
+    .quiz-options label{
+      display:flex;align-items:center;gap:12px;padding:10px 16px;
+      background:var(--bg-light);border-radius:60px;margin-bottom:7px;cursor:pointer;
+      transition:0.2s;border:1px solid var(--soft-border);
+    }
+    .quiz-options label:hover{background:var(--teal);color:white;transform:translateX(-5px);}
+    .quiz-feedback{margin-top:14px;font-weight:700;color:var(--teal);font-size:17px;}
+
+    .ztona-box{
+      background:linear-gradient(135deg,rgba(26,122,110,0.08),rgba(212,168,69,0.08));
+      padding:22px 28px;border-radius:36px;margin:28px 0;
+      border-right:6px solid var(--teal);position:relative;line-height:2.1;
+    }
+    .ztona-box::before{
+      content:'';position:absolute;top:-3px;left:-3px;right:-3px;bottom:-3px;
+      background:linear-gradient(45deg,var(--teal),var(--gold),var(--primary));
+      background-size:200% 200%;border-radius:39px;z-index:-1;opacity:0.3;
+      animation:neonMove 3s linear infinite;
+    }
+
+    .timeline-item{
+      position:relative;padding-right:30px;padding-bottom:24px;border-right:3px solid var(--teal);
+    }
+    .timeline-item::before{
+      content:'';position:absolute;right:-10px;top:5px;
+      width:18px;height:18px;border-radius:50%;
+      background:var(--gold);border:3px solid var(--teal);
+    }
+    .timeline-year{
+      font-family:'Reem Kufi',sans-serif;font-weight:700;font-size:18px;
+      color:var(--teal);margin-bottom:6px;
+    }
+
+    /* ===== FOOTER ===== */
+    .footer-main{background:#080e18;border-top:3px solid var(--gold);padding:48px 24px 28px;margin-top:40px;}
+    .footer-inner{max-width:900px;margin:0 auto;text-align:center;}
+    .footer-brand-name{
+      font-family:'Reem Kufi',sans-serif;font-size:38px;font-weight:700;letter-spacing:5px;
+      background:linear-gradient(90deg,#52a8d4,var(--gold),#52d4c0,#52a8d4);background-size:300% auto;
+      -webkit-background-clip:text;-webkit-text-fill-color:transparent;
+      animation:brandShine 4s linear infinite;display:inline-block;
+    }
+    .footer-tagline{color:#8899bb;margin-bottom:18px;font-family:'Noto Naskh Arabic',serif;}
+    .footer-divider{height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent);margin:24px 0;}
+    .footer-buttons{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;}
+    .footer-btn{
+      background:#111c2e;color:white;padding:11px 26px;border-radius:60px;text-decoration:none;
+      font-weight:700;display:inline-flex;align-items:center;gap:9px;transition:0.3s;
+      border:1px solid transparent;font-family:'Cairo',sans-serif;
+    }
+    .footer-btn:hover{background:var(--teal);transform:translateY(-3px) scale(1.02);border-color:var(--gold);}
+    .footer-copy{color:#6677aa;margin-top:28px;font-size:13px;}
+
+    /* ===== DECORATIVE HEADING ===== */
+    .decorative-h3{
+      font-family:'Amiri',serif;
+      font-size:clamp(20px,4vw,30px);
+      font-weight:700;
+      color:var(--teal);
+      margin:32px 0 16px;
+      position:relative;
+      padding-bottom:10px;
+    }
+    .decorative-h3::after{
+      content:'';
+      position:absolute;
+      bottom:0;right:0;
+      width:60px;height:3px;
+      background:linear-gradient(90deg,var(--gold),var(--teal));
+      border-radius:4px;
+    }
+    .decorative-h4{
+      font-family:'Noto Naskh Arabic',serif;
+      font-size:clamp(16px,3vw,20px);
+      font-weight:700;
+      color:var(--accent);
+      margin:22px 0 12px;
+    }
+
+    /* ===== CHAPTER NUMBER BADGE ===== */
+    .chapter-num{
+      display:inline-block;
+      background:linear-gradient(135deg,var(--teal),#22a090);
+      color:white;
+      font-family:'Reem Kufi',sans-serif;
+      font-size:14px;
+      font-weight:700;
+      padding:4px 14px;
+      border-radius:30px;
+      margin-left:10px;
+      vertical-align:middle;
+    }
+
+    /* ===== RESPONSIVE ===== */
+    @media(max-width:640px){
+      .bio-grid{grid-template-columns:1fr;}
+      .chapter-title{font-size:22px;}
+      .cover-title{font-size:clamp(38px,11vw,64px);}
+      .quiz-section{padding:18px 14px;}
+      .ztona-box{padding:16px 18px;}
+      .top-bar{padding:10px 12px;}
+      .dark-toggle{padding:8px 12px;font-size:12px;}
+      .custom-header{padding:14px 14px;}
+      .rotating-img{width:60px;height:60px;}
+      .table-main{font-size:13px;}
+      .table-main th,.table-main td{padding:9px 10px;}
+      .cards-gallery a{font-size:13px;padding:8px 14px;}
+    }
+    @media(max-width:480px){
+      .chapter-header{flex-direction:column;align-items:flex-start;}
+      .chapter-icon{width:56px;height:56px;font-size:28px;}
+    }
+  </style>
+</head>
+<body>
+
+<!-- CUSTOM HEADER -->
+<div class="custom-header">
+  <div class="image-group">
+    <img src="https://files.catbox.moe/ishu2f.jpg" class="rotating-img" alt="علم مصر"><br>
+    <span class="animated-text" style="font-size:12px;">𝑰 𝒂𝒎 『 ÄḶ.ḊЁḶṚ 』</span>
+  </div>
+  <div style="text-align:center;">
+    <h2 class="animated-text" style="font-family:'Reem Kufi',sans-serif;font-size:clamp(14px,4vw,22px);">
+      『 ÄḶ.ḊЁḶṚ 』<br>&<br>『 Ḷ.Ö.Ṛ.Ḋ 』
+    </h2>
+  </div>
+  <div class="image-group">
+    <img src="https://files.catbox.moe/vhspzu.jpg" class="rotating-img" alt="علم مصر"><br>
+    <span class="animated-text" style="font-size:12px;">𝑰 𝒂𝒎 『 Ḷ.Ö.Ṛ.Ḋ 』</span>
+  </div>
+</div>
+
+<!-- BRAND BAR -->
+<div class="brand-bar">
+  <div class="brand-name">🌍 جُغـرافِيـا مًصّـــرَ وَالعَالَـمِ 🌍</div>
+  <div class="brand-line"></div>
+</div>
+
+<!-- COVER -->
+<div class="cover">
+  <div class="cover-grid"></div>
+  <div class="central-image-container">
+    <img src="https://files.catbox.moe/41agzs.jpg" class="central-rotating-img" alt="شعار مصر">
+  </div>
+  <div class="cover-badge">🌐 مراجعة شاملة · جغرافيا · الصف الثالث الثانوي 2026</div>
+  <h1 class="cover-title">
+    <span class="primary">𝑮𝒆𝒐𝒈𝒓𝒂𝒑𝒉𝒚</span><hr>
+    <span class="gold">أّلَـــجّـــغُـــــرافُــــيِّــــــأّ </span>
+    <span class="teal"></span> 
+    <span class="small">الجغرافيا الاقتصادية · التكتلات الدولية · بلاد العرب والعالم · كل الفصول مفصلة</span>
+  </h1>
+</div>
+
+<!-- TOP BAR -->
+<div class="top-bar">
+  <div style="display:flex;flex:1;align-items:center;gap:10px;flex-wrap:wrap;">
+    <div style="position:relative;flex:3;">
+      <div class="search-wrapper">
+        <input type="text" id="searchInput" placeholder="ابحث عن موضوع... (الاتحاد الأوروبي، النفط، الزراعة...)" />
+        <button id="searchBtn">🔍 بحث</button>
+      </div>
+      <ul class="search-results" id="searchResults"></ul>
+    </div>
+    <button class="dark-toggle" id="darkModeToggle">🌙 وضع ليلي</button>
+  </div>
+</div>
+
+<div class="progress-container"><div class="progress-bar" id="progressBar"></div></div>
+
+<!-- TOC -->
+<div class="toc-wrap">
+  <div class="container">
+    <div class="toc-title">📃 فهرس الوحدات والفصول الدراسية</div>
+    <ul class="cards-gallery">
+      <li><a href="#w1" style="border-left:5px solid #52d4c0;">🌐 و1: الجغرافيا الاقتصادية والنشاط الاقتصادي</a></li>
+      <li><a href="#w2" style="border-left:5px solid var(--gold);">🤝 و2: التكتلات الدولية والنظام الاقتصادي</a></li>
+      <li><a href="#w3" style="border-left:5px solid #52a8d4;">🌿 و3: الجغرافيا الزراعية – الغابات والمراعي</a></li>
+      <li><a href="#w4" style="border-left:5px solid #a83232;">⚓ و4: الجغرافيا الزراعية – الصيد البحري</a></li>
+      <li><a href="#w5" style="border-left:5px solid #d46852;">⛏️ و5: الجغرافيا الصناعية – الصناعة الاستخراجية</a></li>
+      <li><a href="#w6" style="border-left:5px solid #8a6dd4;">🏭 و6: الجغرافيا الصناعية – الصناعة التحويلية</a></li>
+      <li><a href="#w7" style="border-left:5px solid #52d480;">🗺️ و7: جغرافية بلاد العرب</a></li>
+      <li><a href="#w8" style="border-left:5px solid var(--gold);">🌏 و8: جغرافية العالم</a></li>
+    </ul>
+  </div>
+</div>
+
+<div class="container">
+
+<!-- ============================= UNIT 1 ============================= -->
+<section class="chapter" id="w1">
+  <div class="chapter-header">
+    <div class="chapter-icon">🌐</div>
+    <h2 class="chapter-title" style="color:#52d4c0;">
+      الوحدة الأولى <span class="chapter-num">الاقتصاد العالمي</span><br>
+      الجغرافيا الاقتصادية والنشاط الاقتصادي
+    </h2>
+  </div>
+
+  <div class="pullquote">
+    🎯 تهتم الجغرافيا الاقتصادية بدراسة الأنشطة الاقتصادية المختلفة وتوزيعها الجغرافي على سطح الأرض، وما يحكمها من عوامل طبيعية وبشرية.
+  </div>
+
+  <div class="decorative-h3">📌 أولاً: مفهوم الجغرافيا الاقتصادية</div>
+  <div class="bio-grid">
+    <div class="bio-card">
+      <h4>🔬 تعريف الجغرافيا الاقتصادية</h4>
+      <p>هي فرع من فروع الجغرافيا البشرية تدرس <strong>توزيع الأنشطة الاقتصادية</strong> وعلاقتها بالبيئة الجغرافية. تشمل الزراعة والصناعة والتجارة والخدمات وطرق المواصلات وتبادل السلع والثروات الطبيعية.</p>
+    </div>
+    <div class="bio-card">
+      <h4>📊 أقسام النشاط الاقتصادي</h4>
+      <ul>
+        <li><strong>القطاع الأول (الأولي):</strong> الزراعة والرعي والصيد والتعدين والغابات.</li>
+        <li><strong>القطاع الثاني (الثانوي):</strong> الصناعة التحويلية والتصنيع.</li>
+        <li><strong>القطاع الثالث (الخدمي):</strong> التجارة والسياحة والمواصلات والاتصالات.</li>
+        <li><strong>القطاع الرابع (المعرفي):</strong> البحث العلمي والتكنولوجيا والمعلومات.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="decorative-h3">📌 ثانياً: مؤشرات التنمية الاقتصادية</div>
+  <div class="bio-grid">
+    <div class="bio-card">
+      <h4>📈 الناتج المحلي الإجمالي (GDP)</h4>
+      <p>هو إجمالي قيمة السلع والخدمات المنتجة داخل الدولة خلال عام. يُستخدم لقياس الحجم الاقتصادي للدولة. <strong>نصيب الفرد من الناتج المحلي</strong> يعكس مستوى المعيشة والتنمية.</p>
+    </div>
+    <div class="bio-card">
+      <h4>🌐 مؤشر التنمية البشرية (HDI)</h4>
+      <p>يصدره برنامج الأمم المتحدة للتنمية ويقيس ثلاثة محاور: <strong>الصحة</strong> (متوسط العمر المتوقع) + <strong>التعليم</strong> (معدل الأمية + نسبة الالتحاق) + <strong>الدخل</strong> (نصيب الفرد من الناتج). يتراوح بين 0 و1.</p>
+    </div>
+  </div>
+
+  <div class="decorative-h3">📌 ثالثاً: التجارة الدولية</div>
+  <div class="bio-grid">
+    <div class="bio-card">
+      <h4>🚢 مفهوم التجارة الدولية وأهميتها</h4>
+      <p>تبادل السلع والخدمات بين الدول. تنشأ بسبب <strong>الاختلاف في الموارد الطبيعية</strong> وتفاوت التكاليف والتخصص الإنتاجي. تُقاس بالميزان التجاري (الفرق بين الصادرات والواردات).</p>
+    </div>
+    <div class="bio-card">
+      <h4>⚖️ الميزان التجاري</h4>
+      <p><strong>فائض تجاري:</strong> الصادرات > الواردات (وضع مثالي).<br>
+      <strong>عجز تجاري:</strong> الواردات > الصادرات (يُثقل الاقتصاد).<br>
+      <strong>ميزان المدفوعات:</strong> يشمل التجارة + الخدمات + رأس المال + التحويلات.</p>
+    </div>
+  </div>
+
+  <div class="ztona-box">
+    <strong>🌐 زتونة الوحدة الأولى (حفظ سريع):</strong><br>
+    • الجغرافيا الاقتصادية = توزيع الأنشطة الاقتصادية جغرافياً.<br>
+    • القطاعات: أولي (زراعة+تعدين) / ثانوي (صناعة) / ثالثي (خدمات) / رابعي (معرفة).<br>
+    • GDP = قيمة الإنتاج الكلي داخل الدولة.<br>
+    • HDI = صحة + تعليم + دخل (يتراوح 0-1).<br>
+    • فائض تجاري = صادرات أكبر من الواردات.
+  </div>
+
+  <div class="quiz-section">
+    <h3>📋 اختبر نفسك – الوحدة الأولى</h3>
+    <div id="q1"></div>
+    <button class="dark-toggle" id="chk1" style="margin-top:18px;">✅ تحقق</button>
+    <div id="fb1" class="quiz-feedback"></div>
+  </div>
+</section>
+
+<!-- ============================= UNIT 2 ============================= -->
+<section class="chapter" id="w2">
+  <div class="chapter-header">
+    <div class="chapter-icon">🤝</div>
+    <h2 class="chapter-title" style="color:var(--gold);">
+      الوحدة الثانية <span class="chapter-num">التكتلات الدولية</span><br>
+      التكتلات الاقتصادية الدولية والنظام الاقتصادي العالمي
+    </h2>
+  </div>
+
+  <div class="pullquote">
+    🤝 مع تزايد العولمة وترابط الاقتصادات، لجأت الدول إلى تكوين تكتلات اقتصادية إقليمية ودولية لتعزيز التعاون وتحقيق مصالحها المشتركة.
+  </div>
+
+  <div class="decorative-h3">📌 أولاً: الاتحاد الأوروبي (European Union – EU)</div>
+  <div class="bio-grid">
+    <div class="bio-card">
+      <h4>📅 نشأة الاتحاد الأوروبي</h4>
+      <p>بدأت فكرة الاتحاد مع <strong>معاهدة روما 1957</strong> (إنشاء السوق الأوروبية المشتركة)، ثم تطور حتى أصبح الاتحاد الأوروبي رسمياً بموجب <strong>معاهدة ماستريخت 1992</strong>. انتشر ليضم الآن <strong>27 دولة</strong> (بعد خروج بريطانيا Brexit 2020).</p>
+    </div>
+    <div class="bio-card">
+      <h4>💶 إنجازات الاتحاد الأوروبي</h4>
+      <ul>
+        <li>العملة الموحدة <strong>اليورو (€)</strong> منذ 1999 (19 دولة).</li>
+        <li>حرية التنقل والعمل بين دول الاتحاد.</li>
+        <li>السوق الموحدة وإلغاء الرسوم الجمركية الداخلية.</li>
+        <li>البرلمان الأوروبي والمفوضية الأوروبية.</li>
+        <li>أكبر تكتل اقتصادي في العالم.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="decorative-h3">📌 ثانياً: تكتلات دولية أخرى (COMESA)</div>
+  <div class="bio-grid">
+    <div class="bio-card">
+      <h4>🌍 الكوميسا (COMESA)</h4>
+      <p>السوق المشتركة لشرق وجنوب أفريقيا. تأسست عام <strong>1994</strong>. تضم <strong>21 دولة</strong> من أفريقيا. الهدف: إزالة الحواجز التجارية وتعزيز التكامل الاقتصادي بين الدول الأعضاء. مصر عضو فيها.</p>
+    </div>
+    <div class="bio-card">
+      <h4>🌐 منظمة التجارة العالمية (WTO)</h4>
+      <p>تأسست عام <strong>1995</strong> خلفاً لـ GATT. تضم نحو <strong>164 دولة</strong>. تهدف إلى تحرير التجارة الدولية وتخفيض الرسوم الجمركية وحل النزاعات التجارية بين الدول. مقرها جنيف.</p>
+    </div>
+  </div>
+
+  <div class="decorative-h3">📌 ثالثاً: مجلس التعاون الخليجي (GCC)</div>
+  <div class="bio-grid">
+    <div class="bio-card">
+      <h4>🛢️ تأسيس مجلس التعاون</h4>
+      <p>تأسس عام <strong>1981</strong> في أبو ظبي. يضم 6 دول: السعودية، الإمارات، الكويت، قطر، البحرين، عُمان. الهدف: التنسيق والتكامل في كافة المجالات الاقتصادية والاجتماعية والأمنية.</p>
+    </div>
+    <div class="bio-card">
+      <h4>💰 الأهمية الاقتصادية لدول الخليج</h4>
+      <p>تمتلك دول الخليج نحو <strong>40% من احتياطيات النفط العالمي</strong>. تُعدّ من أعلى دول العالم في نصيب الفرد من الدخل. أهمية قناة السويس كممر عالمي للتجارة يربط الخليج بأوروبا.</p>
+    </div>
+  </div>
+
+  <div class="decorative-h3">📌 رابعاً: رابطة الآسيان (ASEAN) وتكتلات أخرى</div>
+  <table class="table-main">
+    <thead>
+      <tr><th>التكتل</th><th>سنة التأسيس</th><th>عدد الدول</th><th>الهدف الرئيسي</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>الاتحاد الأوروبي (EU)</td><td>1992 (ماستريخت)</td><td>27 دولة</td><td>التكامل الاقتصادي والسياسي الكامل</td></tr>
+      <tr><td>نافتا / USMCA</td><td>1994 / 2020</td><td>3 دول (أمريكا+كندا+المكسيك)</td><td>منطقة تجارة حرة في أمريكا الشمالية</td></tr>
+      <tr><td>الآسيان (ASEAN)</td><td>1967</td><td>10 دول</td><td>التعاون الاقتصادي والأمني في جنوب شرق آسيا</td></tr>
+      <tr><td>ميركوسور (MERCOSUR)</td><td>1991</td><td>4+دول</td><td>السوق المشتركة لأمريكا اللاتينية</td></tr>
+      <tr><td>مجلس التعاون الخليجي (GCC)</td><td>1981</td><td>6 دول</td><td>التكامل الخليجي والأمن الإقليمي</td></tr>
+      <tr><td>الكوميسا (COMESA)</td><td>1994</td><td>21 دولة</td><td>السوق المشتركة لشرق وجنوب أفريقيا</td></tr>
+    </tbody>
+  </table>
+
+  <div class="decorative-h3">📌 خامساً: النظام الاقتصادي العالمي الجديد</div>
+  <div class="bio-grid">
+    <div class="bio-card">
+      <h4>🌐 مفهوم العولمة (Globalization)</h4>
+      <p>تشابك وترابط اقتصادات العالم عبر حركة السلع والخدمات ورأس المال والأفراد والمعلومات عبر الحدود. أدت التكنولوجيا والاتصالات والنقل إلى تقليص المسافات وتحويل العالم إلى "قرية كونية".</p>
+    </div>
+    <div class="bio-card">
+      <h4>⚖️ إيجابيات وسلبيات العولمة</h4>
+      <p><strong>الإيجابيات:</strong> انتشار التكنولوجيا، فتح أسواق جديدة، نقل المعرفة والاستثمار.<br>
+      <strong>السلبيات:</strong> تهديد الهوية الثقافية، زيادة التبعية الاقتصادية، إضرار الصناعات المحلية بالدول النامية.</p>
+    </div>
+  </div>
+
+  <div class="ztona-box">
+    <strong>🤝 زتونة الوحدة الثانية (حفظ سريع):</strong><br>
+    • الاتحاد الأوروبي: روما 1957 ← ماستريخت 1992 ← 27 دولة ← اليورو 1999 ← Brexit 2020.<br>
+    • GCC: 1981 ← 6 دول خليجية ← 40% من نفط العالم.<br>
+    • COMESA: 1994 ← 21 دولة أفريقية ← مصر عضو.<br>
+    • WTO: 1995 ← 164 دولة ← تحرير التجارة الدولية.<br>
+    • العولمة: ترابط اقتصادي + إيجابيات (تكنولوجيا) + سلبيات (تبعية).
+  </div>
+
+  <div class="quiz-section">
+    <h3>📋 اختبر نفسك – الوحدة الثانية</h3>
+    <div id="q2"></div>
+    <button class="dark-toggle" id="chk2" style="margin-top:18px;">✅ تحقق</button>
+    <div id="fb2" class="quiz-feedback"></div>
+  </div>
+</section>
+
+<!-- ============================= UNIT 3 ============================= -->
+<section class="chapter" id="w3">
+  <div class="chapter-header">
+    <div class="chapter-icon">🌿</div>
+    <h2 class="chapter-title" style="color:#52a8d4;">
+      الوحدة الثالثة <span class="chapter-num">الجغرافيا الزراعية</span><br>
+      الغابات والمراعي
+    </h2>
+  </div>
+
+  <div class="pullquote">
+    🌿 تُعدّ الغابات والمراعي من أهم الموارد الطبيعية المتجددة التي تلعب دوراً محورياً في الاقتصاد العالمي وفي الحفاظ على البيئة.
+  </div>
+
+  <div class="decorative-h3">📌 أولاً: الغابات العالمية (الأحزمة الغابية)</div>
+  <div class="bio-grid">
+    <div class="bio-card">
+      <h4>🌲 الغابات الاستوائية (المطيرة)</h4>
+      <p><strong>التوزيع:</strong> حوض الأمازون (البرازيل)، حوض الكونغو (أفريقيا)، جنوب شرق آسيا.<br>
+      <strong>المناخ:</strong> حار رطب طوال العام (أمطار > 2000 مم).<br>
+      <strong>أشجارها:</strong> دائمة الخضرة، خشب صلب. تُعدّ "رئة الأرض" بسبب إنتاج الأكسجين.</p>
+    </div>
+    <div class="bio-card">
+      <h4>🌳 الغابات المعتدلة والإبرية</h4>
+      <p><strong>الإبرية (التايغا):</strong> روسيا، كندا، شمال أوروبا. أشجار الصنوبر والتنوب. أكبر مخزون غابي في العالم.<br>
+      <strong>المعتدلة المتساقطة:</strong> وسط أوروبا، شرق أمريكا. أشجار البلوط والزان. تتساقط أوراقها شتاءً.</p>
+    </div>
+  </div>
+
+  <div class="decorative-h3">📌 ثانياً: المراعي الطبيعية وتربية الحيوانات</div>
+  <div class="bio-grid">
+    <div class="bio-card">
+      <h4>🌾 أنواع المراعي</h4>
+      <ul>
+        <li><strong>السافانا (Savanna):</strong> أفريقيا جنوب الصحراء وأمريكا اللاتينية. مراعٍ موسمية.</li>
+        <li><strong>البراري (Prairie):</strong> وسط أمريكا الشمالية. أهم مناطق تربية الأبقار.</li>
+        <li><strong>البامبا (Pampas):</strong> الأرجنتين والأوروغواي. مراعٍ متميزة للأبقار.</li>
+        <li><strong>الاستبس:</strong> آسيا الوسطى وروسيا. مراعٍ جافة للأغنام.</li>
+      </ul>
+    </div>
+    <div class="bio-card">
+      <h4>🐄 أهم مناطق تربية الحيوانات</h4>
+      <p><strong>الأبقار:</strong> الهند (أكثر دول العالم) + البرازيل + الأرجنتين + الولايات المتحدة.<br>
+      <strong>الأغنام:</strong> أستراليا (أولاً) + الصين + الهند.<br>
+      <strong>الخنازير:</strong> الصين (50% من إنتاج العالم).<br>
+      <strong>الإبل:</strong> الدول العربية والأفريقية.</p>
+    </div>
+  </div>
+
+  <div class="decorative-h3">📌 ثالثاً: أنواع الزراعة في العالم</div>
+  <table class="table-main">
+    <thead>
+      <tr><th>نوع الزراعة</th><th>المناطق</th><th>المميزات</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>زراعة الكفاف (المعيشية)</td><td>أفريقيا، آسيا الجنوبية</td><td>إنتاج للاستهلاك الذاتي فقط</td></tr>
+      <tr><td>الزراعة التجارية المكثفة</td><td>أوروبا الغربية، شمال أمريكا</td><td>إنتاج كبير بتقنيات متقدمة للتصدير</td></tr>
+      <tr><td>زراعة البساتين</td><td>البحر المتوسط</td><td>فواكه وخضر وزيتون وكروم</td></tr>
+      <tr><td>الزراعة المروية</td><td>مصر، وادي الرافدين</td><td>تعتمد على مياه الأنهار والري</td></tr>
+      <tr><td>زراعة المزارع (Plantation)</td><td>أمريكا اللاتينية، جنوب شرق آسيا</td><td>محصول واحد للتصدير (قهوة، قصب)</td></tr>
+    </tbody>
+  </table>
+
+  <div class="ztona-box">
+    <strong>🌿 زتونة الوحدة الثالثة (حفظ سريع):</strong><br>
+    • الغابات الاستوائية: الأمازون + الكونغو + جنوب شرق آسيا = "رئة الأرض".<br>
+    • التايغا: روسيا + كندا = أكبر مخزون غابي.<br>
+    • السافانا: أفريقيا. البراري: أمريكا. البامبا: الأرجنتين. الاستبس: آسيا الوسطى.<br>
+    • أبقار: الهند أولاً. أغنام: أستراليا أولاً. خنازير: الصين أولاً.
+  </div>
+
+  <div class="quiz-section">
+    <h3>📋 اختبر نفسك – الوحدة الثالثة</h3>
+    <div id="q3"></div>
+    <button class="dark-toggle" id="chk3" style="margin-top:18px;">✅ تحقق</button>
+    <div id="fb3" class="quiz-feedback"></div>
+  </div>
+</section>
+
+<!-- ============================= UNIT 4 ============================= -->
+<section class="chapter" id="w4">
+  <div class="chapter-header">
+    <div class="chapter-icon">⚓</div>
+    <h2 class="chapter-title" style="color:#a83232;">
+      الوحدة الرابعة <span class="chapter-num">الجغرافيا البحرية</span><br>
+      الجغرافيا الزراعية – الصيد البحري
+    </h2>
+  </div>
+
+  <div class="pullquote">
+    ⚓ يُعدّ الصيد البحري أحد أقدم الأنشطة الاقتصادية البشرية وأهمها غذائياً، وترتبط مناطق الصيد الكبرى بظروف مناخية وجغرافية محددة.
+  </div>
+
+  <div class="decorative-h3">📌 أولاً: أهم مناطق الصيد البحري في العالم</div>
+  <div class="bio-grid">
+    <div class="bio-card">
+      <h4>🐟 المنطقة الشمالية الغربية (المحيط الهادئ)</h4>
+      <p>أكثر مناطق الصيد إنتاجاً في العالم. تشمل بحار اليابان والصين وكوريا. تتميز بالتقاء تيارين: <strong>البارد (كوروشيو)</strong> و<strong>الدافئ (أويا شيو)</strong> مما يوفر بيئة مثالية لتكاثر الأسماك.</p>
+    </div>
+    <div class="bio-card">
+      <h4>🌊 المنطقة الشمالية الشرقية (المحيط الأطلسي)</h4>
+      <p>تشمل بحر الشمال والمياه المحيطة بأوروبا الغربية. تمارس فيها دول كالنرويج وأيسلندا وبريطانيا والدنمارك صيداً تجارياً ضخماً. التقاء التيار الدافئ (الخليج) بالبارد يُثري المياه بالأكسجين والغذاء.</p>
+    </div>
+  </div>
+  <div class="bio-grid">
+    <div class="bio-card">
+      <h4>🎣 المنطقة الجنوبية الغربية (أمريكا اللاتينية)</h4>
+      <p>سواحل بيرو وتشيلي من أغنى مناطق الصيد بسبب <strong>التيار البارد (هومبولت)</strong>. البيرو كانت من أكبر دول الصيد في العالم. محاذاة التيار البارد للساحل ترفع كميات الأنكشوفا (السردين).</p>
+    </div>
+    <div class="bio-card">
+      <h4>📊 أكبر الدول في إنتاج الأسماك</h4>
+      <ul>
+        <li><strong>الصين:</strong> الأولى عالمياً في الصيد والاستزراع السمكي.</li>
+        <li><strong>إندونيسيا:</strong> ثاني أكبر منتج.</li>
+        <li><strong>البيرو:</strong> مشهورة بالأنكشوفا للطحين السمكي.</li>
+        <li><strong>روسيا والنرويج:</strong> صيد بحري واستزراع متقدم.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="decorative-h3">📌 ثانياً: العوامل المؤثرة في الصيد البحري</div>
+  <div class="bio-grid">
+    <div class="bio-card">
+      <h4>🌡️ العوامل الطبيعية</h4>
+      <p><strong>التيارات المحيطية:</strong> التقاء التيارات الدافئة والباردة يُثري الأكسجين والمواد الغذائية.<br>
+      <strong>الجُرف القاري:</strong> المناطق الضحلة قرب الشواطئ تكثر فيها الأسماك.<br>
+      <strong>المصبّات النهرية:</strong> تحمل معها مواد غذائية تُرغب الأسماك.</p>
+    </div>
+    <div class="bio-card">
+      <h4>👥 العوامل البشرية</h4>
+      <p><strong>التكنولوجيا:</strong> السفن الحديثة وشباك الجرف وأجهزة الرادار والصوت.<br>
+      <strong>الاستزراع السمكي (Aquaculture):</strong> تربية الأسماك في مزارع مائية.<br>
+      <strong>التلوث:</strong> يهدد الثروة السمكية ويُقلل الإنتاج.<br>
+      <strong>الصيد الجائر:</strong> يستنزف المخزون السمكي.</p>
+    </div>
+  </div>
+
+  <div class="ztona-box">
+    <strong>⚓ زتونة الوحدة الرابعة (حفظ سريع):</strong><br>
+    • أكبر منطقة صيد: شمال غرب المحيط الهادئ (اليابان + الصين + كوريا).<br>
+    • المحيط الأطلسي: بحر الشمال + النرويج + أيسلندا.<br>
+    • أمريكا اللاتينية: البيرو + تيار هومبولت البارد + الأنكشوفا.<br>
+    • أكبر الدول: الصين أولاً ← إندونيسيا ← البيرو.<br>
+    • العوامل: التيارات المحيطية + الجرف القاري + التكنولوجيا.
+  </div>
+
+  <div class="quiz-section">
+    <h3>📋 اختبر نفسك – الوحدة الرابعة</h3>
+    <div id="q4"></div>
+    <button class="dark-toggle" id="chk4" style="margin-top:18px;">✅ تحقق</button>
+    <div id="fb4" class="quiz-feedback"></div>
+  </div>
+</section>
+
+<!-- ============================= UNIT 5 ============================= -->
+<section class="chapter" id="w5">
+  <div class="chapter-header">
+    <div class="chapter-icon">⛏️</div>
+    <h2 class="chapter-title" style="color:#d46852;">
+      الوحدة الخامسة <span class="chapter-num">الصناعة الاستخراجية</span><br>
+      الجغرافيا الصناعية – الصناعة الاستخراجية
+    </h2>
+  </div>
+
+  <div class="pullquote">
+    ⛏️ تشمل الصناعة الاستخراجية استخراج الثروات الطبيعية من باطن الأرض والمحيطات. وتُعدّ النفط والغاز الطبيعي والمعادن ركيزة أساسية للاقتصاد العالمي.
+  </div>
+
+  <div class="decorative-h3">📌 أولاً: النفط الخام (الذهب الأسود)</div>
+  <div class="bio-grid">
+    <div class="bio-card">
+      <h4>🛢️ أهم مناطق إنتاج النفط</h4>
+      <ul>
+        <li><strong>الخليج العربي:</strong> السعودية (الأولى عالمياً) + العراق + الإمارات + الكويت + إيران.</li>
+        <li><strong>روسيا:</strong> ثاني أكبر منتج عالمي.</li>
+        <li><strong>الولايات المتحدة:</strong> ثالث أكبر منتج (ثورة النفط الصخري).</li>
+        <li><strong>ليبيا والجزائر:</strong> من أهم منتجي النفط العرب.</li>
+        <li><strong>نيجيريا وأنجولا:</strong> أكبر منتجَي النفط في أفريقيا.</li>
+      </ul>
+    </div>
+    <div class="bio-card">
+      <h4>📊 منظمة أوبك (OPEC)</h4>
+      <p>تأسست عام <strong>1960</strong> في بغداد. تضم 13 دولة تمتلك نحو <strong>80% من الاحتياطيات المؤكدة</strong> للنفط في العالم. تتحكم في الإنتاج لتحقيق أسعار مناسبة. <strong>أوبك+</strong> تضم روسيا ودولاً أخرى.</p>
+    </div>
+  </div>
+
+  <div class="decorative-h3">📌 ثانياً: الغاز الطبيعي والفحم</div>
+  <div class="bio-grid">
+    <div class="bio-card">
+      <h4>💨 الغاز الطبيعي</h4>
+      <p><strong>أكبر الدول إنتاجاً:</strong> الولايات المتحدة (أولاً) + روسيا + إيران + قطر.<br>
+      <strong>قطر:</strong> رابع أكبر احتياطيات غاز في العالم، تصدّر LNG للعالم.<br>
+      يُعدّ أنظف من النفط والفحم وأقل تلويثاً للبيئة.</p>
+    </div>
+    <div class="bio-card">
+      <h4>🪨 الفحم الحجري</h4>
+      <p><strong>أكبر الدول إنتاجاً:</strong> الصين (50% من إنتاج العالم) + الهند + الولايات المتحدة + أستراليا + روسيا.<br>
+      يُستخدم أساساً في <strong>توليد الكهرباء</strong> وصناعة الحديد والصلب. أكثر الوقود الأحفوري تلويثاً للبيئة.</p>
+    </div>
+  </div>
+
+  <div class="decorative-h3">📌 ثالثاً: المعادن الرئيسية</div>
+  <table class="table-main">
+    <thead>
+      <tr><th>المعدن</th><th>أكبر المنتجين</th><th>أهم الاستخدامات</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>الحديد</td><td>أستراليا + البرازيل + الصين</td><td>الحديد والصلب والبناء</td></tr>
+      <tr><td>الألومنيوم (بوكسيت)</td><td>أستراليا + غينيا + البرازيل</td><td>الطيران والسيارات والبناء</td></tr>
+      <tr><td>النحاس</td><td>تشيلي (الأولى) + البيرو + الصين</td><td>الكابلات الكهربائية والإلكترونيات</td></tr>
+      <tr><td>الذهب</td><td>الصين + أستراليا + روسيا + جنوب أفريقيا</td><td>المجوهرات + الاحتياطيات الدولية</td></tr>
+      <tr><td>الفوسفات</td><td>المغرب (75% من احتياطيات العالم) + الصين + روسيا</td><td>الأسمدة الزراعية</td></tr>
+    </tbody>
+  </table>
+
+  <div class="ztona-box">
+    <strong>⛏️ زتونة الوحدة الخامسة (حفظ سريع):</strong><br>
+    • نفط: السعودية (أولى) + روسيا + أمريكا. أوبك: 1960 ← 13 دولة ← 80% احتياطي.<br>
+    • غاز: أمريكا أولى + روسيا + قطر (LNG).<br>
+    • فحم: الصين 50% + الهند + أمريكا + أستراليا.<br>
+    • حديد: أستراليا + البرازيل. نحاس: تشيلي. فوسفات: المغرب 75%.<br>
+    • الصين = أكبر منتج للذهب والفحم والنحاس والفوسفات.
+  </div>
+
+  <div class="quiz-section">
+    <h3>📋 اختبر نفسك – الوحدة الخامسة</h3>
+    <div id="q5"></div>
+    <button class="dark-toggle" id="chk5" style="margin-top:18px;">✅ تحقق</button>
+    <div id="fb5" class="quiz-feedback"></div>
+  </div>
+</section>
+
+<!-- ============================= UNIT 6 ============================= -->
+<section class="chapter" id="w6">
+  <div class="chapter-header">
+    <div class="chapter-icon">🏭</div>
+    <h2 class="chapter-title" style="color:#8a6dd4;">
+      الوحدة السادسة <span class="chapter-num">الصناعة التحويلية</span><br>
+      الجغرافيا الصناعية – الصناعة التحويلية والإنتاج
+    </h2>
+  </div>
+
+  <div class="pullquote">
+    🏭 الصناعة التحويلية هي قلب الاقتصاد الحديث وعماد التقدم الصناعي، وتقوم على تحويل المواد الخام إلى منتجات نهائية ذات قيمة مضافة عالية.
+  </div>
+
+  <div class="decorative-h3">📌 أولاً: الصناعة الحديدية والصلب</h3>
+  <div class="bio-grid">
+    <div class="bio-card">
+      <h4>⚙️ عوامل توطّن صناعة الحديد والصلب</h4>
+      <p>تحتاج هذه الصناعة لـ: <strong>خام الحديد + الفحم الكوكس</strong> (لإذابة الخام) + مياه وافرة + مواصلات + عمالة ماهرة + سوق استهلاكي. لذا تتركز قرب مناجم الفحم أو الحديد أو على الساحل لاستيراد المواد.</p>
+    </div>
+    <div class="bio-card">
+      <h4>🏭 أهم مناطق إنتاج الحديد والصلب</h4>
+      <ul>
+        <li><strong>الصين:</strong> أكبر منتج في العالم (50%+ من الإنتاج العالمي).</li>
+        <li><strong>الهند:</strong> ثاني أكبر منتج متنامٍ.</li>
+        <li><strong>اليابان:</strong> متميزة في الصلب عالي الجودة رغم قلة الموارد.</li>
+        <li><strong>الولايات المتحدة وألمانيا:</strong> قوتان صناعيتان تاريخيتان.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="decorative-h3">📌 ثانياً: الصناعات الكيماوية والبتروكيماوية</div>
+  <div class="bio-grid">
+    <div class="bio-card">
+      <h4>🧪 الصناعات الكيماوية</h4>
+      <p>تشمل الأسمدة والمبيدات والأدوية والبلاستيك والدهانات والألياف الصناعية. تتركز في <strong>ألمانيا</strong> (الرائدة عالمياً) + الولايات المتحدة + الصين + اليابان + فرنسا.</p>
+    </div>
+    <div class="bio-card">
+      <h4>⛽ الصناعات البتروكيماوية</h4>
+      <p>تقوم على معالجة النفط والغاز الطبيعي. أهم دولها: الولايات المتحدة + المملكة العربية السعودية + الصين + إيران. مجمعات جازان وينبع والجبيل في السعودية من أكبر مراكز البتروكيماويات.</p>
+    </div>
+  </div>
+
+  <div class="decorative-h3">📌 ثالثاً: صناعة النسيج والمنسوجات</div>
+  <div class="bio-grid">
+    <div class="bio-card">
+      <h4>🧵 المراكز الرئيسية</h4>
+      <p><strong>الصين وبنغلاديش وفيتنام:</strong> الأولى عالمياً في تصدير الملابس والنسيج.<br>
+      <strong>الهند:</strong> ثاني أكبر مصدّر للمنسوجات والملابس.<br>
+      <strong>مصر:</strong> مشهورة بالقطن طويل التيلة الرفيع جداً.</p>
+    </div>
+    <div class="bio-card">
+      <h4>🏭 صناعة السيارات والإلكترونيات</h4>
+      <p><strong>السيارات:</strong> الصين (الأولى) + اليابان (تويوتا، هوندا) + ألمانيا (BMW, Mercedes, VW) + كوريا الجنوبية (هيونداي).<br>
+      <strong>الإلكترونيات:</strong> الصين + كوريا الجنوبية + اليابان + تايوان.</p>
+    </div>
+  </div>
+
+  <div class="ztona-box">
+    <strong>🏭 زتونة الوحدة السادسة (حفظ سريع):</strong><br>
+    • حديد وصلب: الصين 50% + الهند + اليابان (جودة عالية).<br>
+    • كيماويات: ألمانيا أولى + أمريكا + الصين.<br>
+    • بتروكيماويات: السعودية + أمريكا + الصين (مجمعات الجبيل وينبع وجازان).<br>
+    • نسيج: الصين + بنغلاديش + الهند. مصر: قطن طويل التيلة.<br>
+    • سيارات: الصين أولى + اليابان + ألمانيا + كوريا.
+  </div>
+
+  <div class="quiz-section">
+    <h3>📋 اختبر نفسك – الوحدة السادسة</h3>
+    <div id="q6"></div>
+    <button class="dark-toggle" id="chk6" style="margin-top:18px;">✅ تحقق</button>
+    <div id="fb6" class="quiz-feedback"></div>
+  </div>
+</section>
+
+<!-- ============================= UNIT 7 ============================= -->
+<section class="chapter" id="w7">
+  <div class="chapter-header">
+    <div class="chapter-icon">🗺️</div>
+    <h2 class="chapter-title" style="color:#52d480;">
+      الوحدة السابعة <span class="chapter-num">بلاد العرب</span><br>
+      جغرافية بلاد العرب
+    </h2>
+  </div>
+
+  <div class="pullquote">
+    🗺️ يمتد الوطن العربي من المحيط الأطلسي غرباً إلى الخليج العربي شرقاً، ومن البحر المتوسط شمالاً إلى أفريقيا جنوباً، ويتميز بتنوع جغرافي وثروات طبيعية هائلة.
+  </div>
+
+  <div class="decorative-h3">📌 أولاً: الموقع والمساحة</div>
+  <div class="bio-grid">
+    <div class="bio-card">
+      <h4>📍 الموقع الجغرافي للوطن العربي</h4>
+      <p><strong>شمالاً:</strong> البحر المتوسط.<br>
+      <strong>جنوباً:</strong> المحيط الهندي وأفريقيا جنوب الصحراء.<br>
+      <strong>شرقاً:</strong> الخليج العربي وإيران وتركيا.<br>
+      <strong>غرباً:</strong> المحيط الأطلسي.<br>
+      <strong>المساحة:</strong> نحو 14 مليون كم² (10% من مساحة العالم).</p>
+    </div>
+    <div class="bio-card">
+      <h4>🌍 الأهمية الاستراتيجية</h4>
+      <p>يتحكم الوطن العربي في أهم الممرات المائية: <strong>قناة السويس + باب المندب + مضيق هرمز + مضيق جبل طارق</strong>. يمتلك أكبر احتياطيات النفط في العالم. يقع عند ملتقى ثلاث قارات: آسيا وأفريقيا وأوروبا.</p>
+    </div>
+  </div>
+
+  <div class="decorative-h3">📌 ثانياً: التضاريس والمناخ</div>
+  <div class="bio-grid">
+    <div class="bio-card">
+      <h4>⛰️ التضاريس الرئيسية</h4>
+      <ul>
+        <li><strong>السهول الساحلية:</strong> ساحل الخليج، البحر المتوسط.</li>
+        <li><strong>الجبال:</strong> جبال الأطلس (المغرب العربي) + الجبال اليمنية + لبنان + عُمان.</li>
+        <li><strong>الهضاب:</strong> هضبة الأناضول + هضبة نجد بالسعودية.</li>
+        <li><strong>الأودية والأنهار:</strong> النيل + دجلة والفرات.</li>
+        <li><strong>الصحاري:</strong> الصحراء الكبرى + الربع الخالي + صحراء النفود.</li>
+      </ul>
+    </div>
+    <div class="bio-card">
+      <h4>🌡️ أنواع المناخ</h4>
+      <p><strong>المتوسطي:</strong> شمال أفريقيا والشام ولبنان. صيف حار جاف وشتاء معتدل ممطر.<br>
+      <strong>الصحراوي:</strong> معظم الجزيرة العربية وشمال أفريقيا. حار جاف قليل الأمطار.<br>
+      <strong>شبه الجاف:</strong> السودان وموريتانيا وشمال الصومال.<br>
+      <strong>المداري:</strong> اليمن وجنوب السودان. حار ممطر صيفاً.</p>
+    </div>
+  </div>
+
+  <div class="decorative-h3">📌 ثالثاً: الموارد الاقتصادية</div>
+  <table class="table-main">
+    <thead>
+      <tr><th>المورد</th><th>الدول الرئيسية</th><th>الأهمية</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>النفط والغاز</td><td>السعودية، العراق، الإمارات، الكويت، ليبيا، الجزائر</td><td>40%+ من احتياطي النفط العالمي</td></tr>
+      <tr><td>الفوسفات</td><td>المغرب (75% من الاحتياطي العالمي)، الأردن، مصر</td><td>خام الأسمدة الزراعية</td></tr>
+      <tr><td>القطن</td><td>مصر (طويل التيلة)، السودان</td><td>من أجود أنواع القطن في العالم</td></tr>
+      <tr><td>التمور</td><td>مصر، السعودية، العراق، الجزائر</td><td>أكبر منتجي التمور في العالم</td></tr>
+      <tr><td>الفوسفات والبوتاسيوم</td><td>المغرب، الأردن</td><td>تصدير للأسواق العالمية</td></tr>
+    </tbody>
+  </table>
+
+  <div class="ztona-box">
+    <strong>🗺️ زتونة الوحدة السابعة (حفظ سريع):</strong><br>
+    • الوطن العربي: 22 دولة + 14 مليون كم² + 400 مليون نسمة تقريباً.<br>
+    • الممرات: قناة السويس + باب المندب + مضيق هرمز + جبل طارق.<br>
+    • أنهار: النيل + دجلة + الفرات. صحاري: الكبرى + الربع الخالي.<br>
+    • نفط: 40% من الاحتياطي العالمي. فوسفات: المغرب 75%.<br>
+    • قطن: مصر (طويل التيلة). تمور: مصر والسعودية والعراق.
+  </div>
+
+  <div class="quiz-section">
+    <h3>📋 اختبر نفسك – الوحدة السابعة</h3>
+    <div id="q7"></div>
+    <button class="dark-toggle" id="chk7" style="margin-top:18px;">✅ تحقق</button>
+    <div id="fb7" class="quiz-feedback"></div>
+  </div>
+</section>
+
+<!-- ============================= UNIT 8 ============================= -->
+<section class="chapter" id="w8">
+  <div class="chapter-header">
+    <div class="chapter-icon">🌏</div>
+    <h2 class="chapter-title" style="color:var(--gold);">
+      الوحدة الثامنة <span class="chapter-num">جغرافية العالم</span><br>
+      جغرافية العالم – القارات والمحيطات والدول الكبرى
+    </h2>
+  </div>
+
+  <div class="pullquote">
+    🌏 تتنوع قارات العالم الست في طبيعتها وسكانها وثرواتها. ويُشكّل فهم جغرافية العالم أساساً لإدراك المشكلات الكونية الراهنة من تغير مناخي وصراعات على الموارد.
+  </div>
+
+  <div class="decorative-h3">📌 أولاً: قارة آسيا</div>
+  <div class="bio-grid">
+    <div class="bio-card">
+      <h4>🌏 أكبر وأكثر القارات سكاناً</h4>
+      <p><strong>المساحة:</strong> 44.6 مليون كم² (30% من مساحة اليابسة).<br>
+      <strong>السكان:</strong> نحو 4.7 مليار نسمة (60% من سكان العالم).<br>
+      <strong>أعلى قمة في العالم:</strong> جبل إيفرست (8848 م) في جبال الهيمالايا.<br>
+      <strong>أكبر اقتصادين:</strong> الصين (2) والهند (3) بعد أمريكا.</p>
+    </div>
+    <div class="bio-card">
+      <h4>🏔️ أهم التضاريس الآسيوية</h4>
+      <ul>
+        <li><strong>جبال الهيمالايا:</strong> أعلى جبال العالم. فاصل طبيعي بين جنوب آسيا وبقيتها.</li>
+        <li><strong>سيبيريا:</strong> أكبر سهل في العالم. مخزون هائل من الموارد.</li>
+        <li><strong>النهر الأصفر وتشيانغ:</strong> من أطول أنهار العالم في الصين.</li>
+        <li><strong>نهر الغانج:</strong> المقدّس في الهند. أهم الأنهار الهندية.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="decorative-h3">📌 ثانياً: قارة أفريقيا</div>
+  <div class="bio-grid">
+    <div class="bio-card">
+      <h4>🌍 ثاني أكبر القارات</h4>
+      <p><strong>المساحة:</strong> 30.4 مليون كم².<br>
+      <strong>السكان:</strong> نحو 1.4 مليار نسمة.<br>
+      <strong>أطول نهر في العالم:</strong> نهر النيل (6650 كم).<br>
+      <strong>أعلى قمة في أفريقيا:</strong> جبل كليمنجارو (5895 م) في تنزانيا.<br>
+      أغنى قارة في الموارد الطبيعية الخام.</p>
+    </div>
+    <div class="bio-card">
+      <h4>💎 ثروات أفريقيا</h4>
+      <ul>
+        <li><strong>الذهب:</strong> جنوب أفريقيا وغانا والكونغو.</li>
+        <li><strong>الماس:</strong> جنوب أفريقيا وبوتسوانا والكونغو.</li>
+        <li><strong>النفط:</strong> نيجيريا وأنجولا وليبيا والجزائر.</li>
+        <li><strong>الكوبالت:</strong> الكونغو (65% من الإنتاج العالمي).</li>
+        <li><strong>الكاكاو:</strong> ساحل العاج وغانا.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="decorative-h3">📌 ثالثاً: القارتان الأمريكيتان وأوروبا وأستراليا</div>
+  <div class="bio-grid">
+    <div class="bio-card">
+      <h4>🌎 أمريكا الشمالية</h4>
+      <p><strong>أمريكا الشمالية:</strong> الولايات المتحدة (أكبر اقتصاد) + كندا (أكبر مساحة) + المكسيك.<br>
+      أكبر منطقة إنتاج حبوب في العالم (Corn Belt + Wheat Belt).<br>
+      <strong>أمريكا اللاتينية:</strong> البرازيل (أكبر اقتصاد لاتيني + أمازون) + الأرجنتين + المكسيك.</p>
+    </div>
+    <div class="bio-card">
+      <h4>🌍 أوروبا وأستراليا</h4>
+      <p><strong>أوروبا:</strong> ألمانيا (أكبر اقتصاد أوروبي) + فرنسا + بريطانيا + إيطاليا. مركز الحضارة الصناعية الحديثة.<br>
+      <strong>أستراليا:</strong> أكبر منتج للصوف والألومنيوم (بوكسيت). ثاني أكبر منتج للحديد. تصدّر للصين والهند واليابان.</p>
+    </div>
+  </div>
+
+  <div class="decorative-h3">📌 رابعاً: القضايا البيئية العالمية</div>
+  <div class="bio-grid">
+    <div class="bio-card">
+      <h4>🌡️ التغير المناخي (ظاهرة الاحتباس الحراري)</h4>
+      <p>ارتفاع درجات حرارة الأرض بسبب غازات الاحتباس الحراري (CO₂ + ميثان). النتائج: ذوبان الجليد + ارتفاع منسوب البحار + موجات حرارة + جفاف. <strong>اتفاقية باريس 2015</strong> لتحديد الانبعاثات.</p>
+    </div>
+    <div class="bio-card">
+      <h4>🏜️ التصحّر ونقص المياه</h4>
+      <p><strong>التصحّر:</strong> تحول الأراضي الزراعية لصحراء. يهدد أفريقيا وآسيا والوطن العربي. أسبابه: إزالة الغابات + الرعي الجائر + الجفاف.<br>
+      <strong>الأزمة المائية:</strong> نقص المياه يهدد 2 مليار شخص. مصر تعاني من أزمة سد النهضة الإثيوبي.</p>
+    </div>
+  </div>
+
+  <div class="ztona-box">
+    <strong>🌏 زتونة الوحدة الثامنة (حفظ سريع):</strong><br>
+    • آسيا: أكبر قارة + 60% من سكان العالم + إيفرست 8848م + الصين والهند.<br>
+    • أفريقيا: نهر النيل (أطول نهر) + كليمنجارو (أعلى قمة) + كوبالت الكونغو 65%.<br>
+    • أمريكا: Corn Belt + الأمازون (رئة الأرض) + البرازيل أكبر اقتصاد لاتيني.<br>
+    • أستراليا: صوف + بوكسيت + حديد ← تصدير للصين والهند.<br>
+    • بيئة: احتباس حراري + اتفاقية باريس 2015 + تصحر + أزمة مياه.
+  </div>
+
+  <div class="quiz-section">
+    <h3>📋 اختبر نفسك – الوحدة الثامنة</h3>
+    <div id="q8"></div>
+    <button class="dark-toggle" id="chk8" style="margin-top:18px;">✅ تحقق</button>
+    <div id="fb8" class="quiz-feedback"></div>
+  </div>
+
+  <!-- FINAL EXAM -->
+  <div class="quiz-section" style="border:2px solid var(--gold);">
+    <h3>🏆 الاختبار الشامل – جميع الوحدات (20 سؤال)</h3>
+    <div id="qfinal"></div>
+    <button class="dark-toggle" id="chkfinal" style="margin-top:18px;background:var(--accent);">✅ تحقق من الإجابات</button>
+    <div id="fbfinal" class="quiz-feedback"></div>
+  </div>
+</section>
+
+</div><!-- end container -->
+
+<!-- ============================= FOOTER ============================= -->
+<footer class="footer-main">
+  <div class="footer-inner">
+    <span class="footer-brand-name">『 ÄḶ.ḊЁḶṚ 』<br>&<br>『 Ḷ.Ö.Ṛ.Ḋ 』</span>
+    <br><br><hr style="border-color:rgba(212,168,69,0.3);"><br>
+    <div class="footer-tagline">  مًرآجًعًهّ آلَجًغّرآفًيَآ · آلَصّفُ آلَثًآلَثً آلَثًآنِوٌيَ 2026</div>
+    <div class="footer-divider"></div>
+    <div class="footer-buttons">
+      <a href="https://wa.me/+201557326736?text=ازيك+يا+『 ÄḶ.ḊЁḶṚ 』+كونت+عايز/ه+حاجه+عن+التطبيق" target="_blank" class="footer-btn">تٌوٌآصّلَ مًعٌ 『 ÄḶ.ḊЁḶṚ 』 وٌتٌسِآبً 📨</a>
+      <a href="https://t.me/al_delr_2" target="_blank" class="footer-btn">تٌوٌآصّلَ مًعٌ 『 ÄḶ.ḊЁḶṚ 』 تٌيَلَيَجّرآمً 📩</a>
+    </div>
+    <br><hr style="border-color:rgba(212,168,69,0.2);"><br>
+    <div class="footer-buttons">
+      <a href="https://wa.me/+201221143060?text=ازيك+يا+『 Ḷ.Ö.Ṛ.Ḋ 』+كونت+عايز/ه+حاجه+عن+التطبيق+او+الويب+سايد+بتاع+المواد" target="_blank" class="footer-btn">تٌوٌآصّلَ مًعٌ 『 Ḷ.Ö.Ṛ.Ḋ 』 وٌتٌسِآبً 📨</a>
+      <a href="https://t.me/hkrroy" target="_blank" class="footer-btn">تٌوٌآصّلَ مًعٌ 『 Ḷ.Ö.Ṛ.Ḋ 』 تٌيَلَيَجّرآمً 📩</a>
+    </div>
+    <div class="footer-divider"></div>
+    <div class="footer-copy">
+      جّمًيَعٌ آلَحًقُوٌقُ مًحًفُوٌظُهّ لَـ 
+      <span style="color:var(--gold);">『 ÄḶ.ḊЁḶṚ 』 & 『 Ḷ.Ö.Ṛ.Ḋ 』</span> 2026©.<br>
+      صّمًمً لَمًسِآعٌدٍةّ طِلَابً أدٍبًيَ ثًآنِوٌيَ عٌآمً · بًآلَتٌوٌفُيَقُ لَلَجّمًيَعٌ
+    </div>
+  </div>
+  
+  <center>
+   <div><span style="color: greenyellow;">بالتوفيق لل جميع ♡<br>
+ 𝑮𝒐𝒐𝒅 𝒍𝒖𝒄𝒌 𝒕𝒐 𝒆𝒗𝒆𝒓𝒚𝒐
+ 𝒏𝒆 <span></cente>
+</footer>
+
+<!-- ============================= JAVASCRIPT ============================= -->
+<script>
+(function(){
+  // Dark Mode
+  const darkToggle=document.getElementById('darkModeToggle');
+  if(darkToggle)darkToggle.addEventListener('click',()=>{
+    document.body.classList.toggle('dark');
+    darkToggle.innerHTML=document.body.classList.contains('dark')?'☀️ وضع نهاري':'🌙 وضع ليلي';
+  });
+
+  // Progress Bar
+  window.addEventListener('scroll',()=>{
+    const winScroll=document.documentElement.scrollTop;
+    const height=document.documentElement.scrollHeight-window.innerHeight;
+    const bar=document.getElementById('progressBar');
+    if(bar)bar.style.width=(winScroll/height)*100+'%';
+  });
+
+  // Search
+  const si=document.getElementById('searchInput');
+  const sb=document.getElementById('searchBtn');
+  const sr=document.getElementById('searchResults');
+  function doSearch(){
+    const term=si.value.trim();
+    if(sr){sr.innerHTML='';sr.style.display='none';}
+    if(!term)return;
+    document.querySelectorAll('.highlight').forEach(el=>{
+      const p=el.parentNode;p.replaceChild(document.createTextNode(el.textContent),el);p.normalize();
+    });
+    const container=document.querySelector('.container');if(!container)return;
+    const walker=document.createTreeWalker(container,NodeFilter.SHOW_TEXT,null);
+    const nodes=[];while(walker.nextNode())nodes.push(walker.currentNode);
+    const matches=[];
+    nodes.forEach(node=>{
+      if(node.parentElement.tagName==='SCRIPT'||node.parentElement.classList?.contains('highlight'))return;
+      const regex=new RegExp(`(${term})`,'gi');
+      if(regex.test(node.textContent)){
+        const span=document.createElement('span');
+        span.innerHTML=node.textContent.replace(regex,`<mark class="highlight" style="background:var(--gold);color:#000;border-radius:3px;padding:0 2px;">$1</mark>`);
+        node.parentNode.replaceChild(span,node);
+        const sec=span.closest('.chapter,.bio-card,p');
+        if(sec&&!matches.includes(sec))matches.push(sec);
+      }
+    });
+    if(matches.length&&sr){
+      sr.style.display='block';
+      matches.slice(0,8).forEach((s,i)=>{
+        const li=document.createElement('li');
+        li.textContent=(s.classList.contains('chapter')?s.querySelector('h2')?.textContent:s.textContent.slice(0,60))||`نتيجة ${i+1}`;
+        li.addEventListener('click',()=>{s.scrollIntoView({behavior:'smooth',block:'center'});sr.style.display='none';});
+        sr.appendChild(li);
+      });
+    }
+  }
+  if(sb){sb.addEventListener('click',doSearch);si.addEventListener('keypress',e=>{if(e.key==='Enter')doSearch();});}
+
+  // Quiz Engine
+  function buildQuiz(id,qs){
+    const c=document.getElementById(id);if(!c)return;
+    let h='';
+    qs.forEach((q,i)=>{
+      h+=`<div class="quiz-question">${i+1}. ${q.q}</div><div class="quiz-options">`;
+      q.opts.forEach((o,j)=>h+=`<label><input type="radio" name="${id}_${i}" value="${j}"> ${o}</label>`);
+      h+=`</div>`;
+    });
+    c.innerHTML=h;
+  }
+  function checkQuiz(qs,id,fbId){
+    let score=0;
+    qs.forEach((q,i)=>{
+      const sel=document.querySelector(`input[name="${id}_${i}"]:checked`);
+      if(sel&&parseInt(sel.value)===q.ans)score++;
+    });
+    const fb=document.getElementById(fbId);if(!fb)return;
+    let msg=`نتيجتك: ${score} / ${qs.length}`;
+    if(score===qs.length)msg+=' 🏆 ممتاز!';
+    else if(score>=qs.length*0.7)msg+=' 👍 جيد جداً!';
+    else if(score>=qs.length*0.5)msg+=' 📚 مقبول. راجع الوحدة.';
+    else msg+=' 📖 راجع الوحدة مرة أخرى.';
+    fb.textContent=msg;
+  }
+
+  // =========== أسئلة الوحدات ===========
+  const Q1=[
+    {q:'ما الفرع الذي تنتمي إليه الجغرافيا الاقتصادية؟',opts:['الجغرافيا الطبيعية','الجغرافيا البشرية','الجغرافيا المناخية','الجغرافيا الفلكية'],ans:1},
+    {q:'أي من التالي ينتمي للقطاع الأولي؟',opts:['صناعة السيارات','الزراعة والتعدين','الخدمات المصرفية','البحث العلمي'],ans:1},
+    {q:'ما الاختصار الإنجليزي لمؤشر التنمية البشرية؟',opts:['GDP','GNP','HDI','WTO'],ans:2},
+    {q:'ما الذي يعنيه الفائض التجاري؟',opts:['الواردات أكبر من الصادرات','الصادرات أكبر من الواردات','تساوي الصادرات والواردات','انعدام التجارة'],ans:1},
+    {q:'يتراوح مؤشر التنمية البشرية بين:',opts:['0 و10','0 و1','1 و100','1 و10'],ans:1}
+  ];
+  const Q2=[
+    {q:'في أي عام تأسس الاتحاد الأوروبي رسمياً بمعاهدة ماستريخت؟',opts:['1957','1979','1992','2002'],ans:2},
+    {q:'كم عدد دول الاتحاد الأوروبي بعد خروج بريطانيا؟',opts:['25','26','27','28'],ans:2},
+    {q:'في أي عام تأسس مجلس التعاون الخليجي؟',opts:['1971','1975','1981','1990'],ans:2},
+    {q:'ما الدولة الكبرى التي انضمت لأوبك+ رغم عدم عضويتها في أوبك؟',opts:['الصين','الولايات المتحدة','روسيا','اليابان'],ans:2},
+    {q:'في أي عام تأسست الكوميسا (COMESA)؟',opts:['1985','1990','1994','2000'],ans:2}
+  ];
+  const Q3=[
+    {q:'أين تتركز الغابات الاستوائية المطيرة؟',opts:['روسيا وكندا','الأمازون والكونغو وجنوب شرق آسيا','أستراليا وجنوب أفريقيا','أوروبا الغربية'],ans:1},
+    {q:'ما نوع الغابات التي تتركز في روسيا وكندا؟',opts:['الاستوائية','الإبرية (التايغا)','المعتدلة المتساقطة','المتوسطية'],ans:1},
+    {q:'ما الدولة الأولى عالمياً في عدد الأبقار؟',opts:['البرازيل','الأرجنتين','الهند','الولايات المتحدة'],ans:2},
+    {q:'ما الدولة الأولى عالمياً في إنتاج الأغنام؟',opts:['أستراليا','الصين','نيوزيلندا','روسيا'],ans:0},
+    {q:'ماذا تُسمى المراعي الطبيعية في الأرجنتين؟',opts:['السافانا','البراري','البامبا','الاستبس'],ans:2}
+  ];
+  const Q4=[
+    {q:'أين تقع أكبر مناطق الصيد البحري في العالم؟',opts:['المحيط الهادئ الجنوبي','شمال غرب المحيط الهادئ','المحيط الهندي','البحر المتوسط'],ans:1},
+    {q:'ما التيار البحري البارد المشهور قرب سواحل بيرو وتشيلي؟',opts:['تيار الخليج','تيار كوروشيو','تيار هومبولت','تيار أويا شيو'],ans:2},
+    {q:'ما الدولة الأولى عالمياً في إنتاج الأسماك؟',opts:['اليابان','النرويج','البيرو','الصين'],ans:3},
+    {q:'ما أثر التقاء التيارات الدافئة والباردة على الصيد؟',opts:['يُقلل الأسماك','يزيد الأكسجين والغذاء فيكثر الأسماك','يُلوث المياه','ليس له تأثير'],ans:1},
+    {q:'ما مصطلح تربية الأسماك في مزارع مائية؟',opts:['الصيد البحري','الاستزراع السمكي','الصيد الجائر','الصيد الساحلي'],ans:1}
+  ];
+  const Q5=[
+    {q:'ما الدولة الأولى عالمياً في إنتاج النفط؟',opts:['العراق','روسيا','المملكة العربية السعودية','إيران'],ans:2},
+    {q:'في أي عام تأسست منظمة أوبك؟',opts:['1950','1955','1960','1965'],ans:2},
+    {q:'ما الدولة الأولى عالمياً في احتياطيات الفوسفات؟',opts:['الأردن','مصر','المغرب','الجزائر'],ans:2},
+    {q:'ما الدولة الأولى عالمياً في إنتاج الفحم الحجري؟',opts:['الهند','الولايات المتحدة','أستراليا','الصين'],ans:3},
+    {q:'ما الدولة الأولى عالمياً في إنتاج النحاس؟',opts:['البيرو','الصين','تشيلي','أستراليا'],ans:2}
+  ];
+  const Q6=[
+    {q:'ما الدولة الأولى عالمياً في إنتاج الحديد والصلب؟',opts:['الهند','اليابان','الولايات المتحدة','الصين'],ans:3},
+    {q:'أي دولة تُعدّ رائدة عالمياً في الصناعات الكيماوية؟',opts:['فرنسا','بريطانيا','ألمانيا','إيطاليا'],ans:2},
+    {q:'أي الدول مشهورة بالقطن طويل التيلة؟',opts:['الهند','باكستان','مصر','السودان'],ans:2},
+    {q:'أي الدول الأولى عالمياً في صناعة السيارات؟',opts:['اليابان','ألمانيا','كوريا الجنوبية','الصين'],ans:3},
+    {q:'أين تقع مجمعات الجبيل وينبع الصناعية؟',opts:['الإمارات','الكويت','المملكة العربية السعودية','قطر'],ans:2}
+  ];
+  const Q7=[
+    {q:'ما مساحة الوطن العربي التقريبية؟',opts:['7 مليون كم²','10 مليون كم²','14 مليون كم²','20 مليون كم²'],ans:2},
+    {q:'أي الممرات التالية يقع في الوطن العربي؟',opts:['مضيق ملقا','قناة بنما','قناة السويس','مضيق جبل طارق (ليس عربياً خالصاً)'],ans:2},
+    {q:'كم تمثل احتياطيات النفط في الوطن العربي من الإنتاج العالمي؟',opts:['20%','30%','40%','60%'],ans:2},
+    {q:'ما الدولة العربية التي تمتلك 75% من احتياطيات الفوسفات العالمية؟',opts:['مصر','الأردن','تونس','المغرب'],ans:3},
+    {q:'ما نوع قطن مصر المشهور؟',opts:['قصير التيلة','متوسط التيلة','طويل التيلة','فائق الطول'],ans:2}
+  ];
+  const Q8=[
+    {q:'ما أطول نهر في العالم؟',opts:['الأمازون','المسيسيبي','النيل','الكونغو'],ans:2},
+    {q:'ما أعلى قمة في العالم وفي أي جبال؟',opts:['قمة ماكنلي في الروكي','إيفرست في الهيمالايا','مونت بلان في الألب','كليمنجارو في أفريقيا'],ans:1},
+    {q:'ما الدولة التي تمتلك 65% من الإنتاج العالمي لمعدن الكوبالت؟',opts:['جنوب أفريقيا','نيجيريا','غانا','الكونغو'],ans:3},
+    {q:'ما الاتفاقية الدولية لمواجهة التغير المناخي عام 2015؟',opts:['اتفاقية كيوتو','اتفاقية باريس','اتفاقية ريو','اتفاقية مونتريال'],ans:1},
+    {q:'ما أكبر اقتصاد في أمريكا اللاتينية؟',opts:['المكسيك','كولومبيا','الأرجنتين','البرازيل'],ans:3}
+  ];
+  const QFINAL=[
+    {q:'ما الفرع الذي تنتمي إليه الجغرافيا الاقتصادية؟',opts:['الجغرافيا الطبيعية','الجغرافيا البشرية','الفلك','الفيزياء'],ans:1},
+    {q:'ما اختصار مؤشر التنمية البشرية؟',opts:['GDP','GNP','HDI','WTO'],ans:2},
+    {q:'في أي عام تأسست معاهدة ماستريخت للاتحاد الأوروبي؟',opts:['1957','1986','1992','2002'],ans:2},
+    {q:'كم دولة في مجلس التعاون الخليجي؟',opts:['4','5','6','7'],ans:2},
+    {q:'أين تتركز غابات التايغا الإبرية؟',opts:['أمريكا اللاتينية','أفريقيا الوسطى','روسيا وكندا','جنوب شرق آسيا'],ans:2},
+    {q:'ما الدولة الأولى في إنتاج الأسماك عالمياً؟',opts:['اليابان','الصين','البيرو','النرويج'],ans:1},
+    {q:'ما التيار البحري المسؤول عن وفرة الأسماك قرب بيرو وتشيلي؟',opts:['تيار الخليج','تيار كوروشيو','تيار هومبولت','تيار لابرادور'],ans:2},
+    {q:'ما الدولة الأولى عالمياً في إنتاج النفط؟',opts:['روسيا','أمريكا','السعودية','العراق'],ans:2},
+    {q:'في أي عام تأسست أوبك؟',opts:['1950','1960','1970','1980'],ans:1},
+    {q:'ما الدولة الأولى في احتياطيات الفوسفات العالمية؟',opts:['الأردن','مصر','المغرب','الجزائر'],ans:2},
+    {q:'ما الدولة الأولى عالمياً في إنتاج الحديد والصلب؟',opts:['اليابان','ألمانيا','الصين','الهند'],ans:2},
+    {q:'أي دولة رائدة في الصناعات الكيماوية عالمياً؟',opts:['فرنسا','ألمانيا','اليابان','بريطانيا'],ans:1},
+    {q:'ما مساحة الوطن العربي التقريبية؟',opts:['7 مليون','10 مليون','14 مليون','20 مليون'] ,ans:2},
+    {q:'ما الممر المائي الأبرز في الوطن العربي؟',opts:['قناة بنما','قناة السويس','مضيق ملقا','مضيق جبل الطاق'],ans:1},
+    {q:'ما نوع قطن مصر الشهير؟',opts:['قصير التيلة','متوسط التيلة','طويل التيلة','قصير جداً'],ans:2},
+    {q:'ما أطول نهر في العالم؟',opts:['الأمازون','النيل','المسيسيبي','السند'],ans:1},
+    {q:'أي اتفاقية لمواجهة التغير المناخي عام 2015؟',opts:['كيوتو','باريس','ريو','مونتريال'],ans:1},
+    {q:'ما الدولة التي تمتلك 65% من إنتاج الكوبالت العالمي؟',opts:['جنوب أفريقيا','نيجيريا','الكونغو','غانا'],ans:2},
+    {q:'ما أكبر اقتصاد في أمريكا اللاتينية؟',opts:['المكسيك','الأرجنتين','البرازيل','كولومبيا'],ans:2},
+    {q:'ما الدولة الأولى في صناعة السيارات عالمياً؟',opts:['اليابان','ألمانيا','كوريا الجنوبية','الصين'],ans:3}
+  ];
+
+  buildQuiz('q1',Q1);buildQuiz('q2',Q2);buildQuiz('q3',Q3);buildQuiz('q4',Q4);
+  buildQuiz('q5',Q5);buildQuiz('q6',Q6);buildQuiz('q7',Q7);buildQuiz('q8',Q8);
+  buildQuiz('qfinal',QFINAL);
+
+  document.getElementById('chk1')?.addEventListener('click',()=>checkQuiz(Q1,'q1','fb1'));
+  document.getElementById('chk2')?.addEventListener('click',()=>checkQuiz(Q2,'q2','fb2'));
+  document.getElementById('chk3')?.addEventListener('click',()=>checkQuiz(Q3,'q3','fb3'));
+  document.getElementById('chk4')?.addEventListener('click',()=>checkQuiz(Q4,'q4','fb4'));
+  document.getElementById('chk5')?.addEventListener('click',()=>checkQuiz(Q5,'q5','fb5'));
+  document.getElementById('chk6')?.addEventListener('click',()=>checkQuiz(Q6,'q6','fb6'));
+  document.getElementById('chk7')?.addEventListener('click',()=>checkQuiz(Q7,'q7','fb7'));
+  document.getElementById('chk8')?.addEventListener('click',()=>checkQuiz(Q8,'q8','fb8'));
+  document.getElementById('chkfinal')?.addEventListener('click',()=>checkQuiz(QFINAL,'qfinal','fbfinal'));
+})();
+</script>
+</body>
+</html>
